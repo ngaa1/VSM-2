@@ -1,0 +1,12 @@
+# Database files
+excel_data.db
+models/excel_data_transformed.db
+models/excel_data_transformed.db-shm
+models/excel_data_transformed.db-wal
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs and temporary files
+process_report.txt
