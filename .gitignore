@@ -4,6 +4,9 @@ models/excel_data_transformed.db
 models/excel_data_transformed.db-shm
 models/excel_data_transformed.db-wal
 
+models/
+.db
+
 # Python cache
 __pycache__/
 *.pyc
